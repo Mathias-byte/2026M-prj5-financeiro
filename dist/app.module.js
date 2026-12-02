@@ -15,9 +15,10 @@ const boleto_module_1 = require("./boletos/boleto.module");
 const pagamento_module_1 = require("./pagamentos/pagamento.module");
 const receita_module_1 = require("./receitas/receita.module");
 const despesa_module_1 = require("./despesas/despesa.module");
+const health_module_1 = require("./health/health.module");
 let AppModule = class AppModule {
 };
 exports.AppModule = AppModule;
 exports.AppModule = AppModule = __decorate([
-    (0, common_1.Module)({ imports: [config_1.ConfigModule.forRoot({ isGlobal: true }), prisma_module_1.PrismaModule, cobranca_module_1.CobrancaModule, boleto_module_1.BoletoModule, pagamento_module_1.PagamentoModule, receita_module_1.ReceitaModule, despesa_module_1.DespesaModule] })
+    (0, common_1.Module)({ imports: [config_1.ConfigModule.forRoot({ isGlobal: true }), prisma_module_1.PrismaModule, cobranca_module_1.CobrancaModule, boleto_module_1.BoletoModule, pagamento_module_1.PagamentoModule, receita_module_1.ReceitaModule, despesa_module_1.DespesaModule, health_module_1.HealthModule] })
 ], AppModule);
